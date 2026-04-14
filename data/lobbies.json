@@ -1,0 +1,14 @@
+{
+  "lobbies": [
+    {
+      "id": 1,
+      "name": "Lobby 1",
+      "players": []
+    },
+    {
+      "id": 2,
+      "name": "Lobby 2",
+      "players": []
+    }
+  ]
+}
